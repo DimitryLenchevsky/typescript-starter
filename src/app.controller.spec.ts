@@ -12,6 +12,8 @@ describe('AppController', () => {
     }).compile();
   });
 
+  // TODO: add more tests
+
   describe('getHello', () => {
     it('should return "Hello World!"', () => {
       const appController = app.get(AppController);
